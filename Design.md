@@ -6,6 +6,8 @@ Output is expressed in [MrGuarreto's command combiner format](https://mrgarretto
 
 **NOTE**: output is not yet tested, test and open an issue in case there is a problem.
 
+**NOTE**: namespaces are used to help isolate modules so ids and such won't conflict or collide. namescpaces are used in scoreboards objectives, custom names ... etc (any others open an issue)
+
 ## Example 1 (Simpler Commands)
 Code:
 
